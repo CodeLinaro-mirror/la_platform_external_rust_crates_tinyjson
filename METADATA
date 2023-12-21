@@ -23,10 +23,14 @@ description:
 
 third_party {
   url {
-    type: ARCHIVE
+    type: HOMEPAGE
     value: "https://crates.io/crates/tinyjson"
   }
-  version: "v2.5.1"
+  url {
+    type: ARCHIVE
+    value: "https://static.crates.io/crates/tinyjson/tinyjson-2.5.1.crate"
+  }
+  version: "2.5.1"
   last_upgrade_date { year: 2023 month: 2 day: 13 }
   license_type: NOTICE
 }
